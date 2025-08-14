@@ -1,0 +1,63 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<!-- Search box -->
+<div>
+<input class="mb-3" name="q" id="searchInput" placeholder="جستجو بر اساس نام"
+    oninput="liveSearch()">
+</div>
+<!-- table -->
+<table class="table table-striped border">
+    <thead class="table-primary">
+        <tr class="bg-primary-subtle ">
+            <th scope="col">ردیف 
+            </th>
+            <th scope="col">نام و نام خانوادگی
+                <div class="d-flex gap-1">
+                    <button class="btn-order" id="full_name_asc">&#9660;</button>
+                    <button class="btn-order" id="full_name_dec">&#9650;</button>
+                </div>
+            </th>
+
+            <th scope="col">نام شرکت
+
+                <div class="d-flex gap-1">
+                    <button class="btn-order" id="company_name_asc">&#9660;</button>
+                    <button class="btn-order" id="company_name_dec">&#9650;</button>
+                </div>
+            </th>
+            <th scope="col">شهر
+                <div class="d-flex gap-1">
+                    <button class="btn-order" id="city_asc">&#9660;</button>
+                    <button class="btn-order" id="city_dec">&#9650;</button>
+                </div>
+            </th>
+            <th scope="col">پست سازمانی
+                <div class="d-flex gap-1">
+                    <button class="btn-order" id="position_asc">&#9660;</button>
+                    <button class="btn-order" id="position_dec">&#9650;</button>
+                </div>
+            </th>
+            <th scope="col">شماره داخلی
+                <div class="d-flex gap-1">
+                    <button class="btn-order" id="internal_number_asc">&#9660;</button>
+                    <button class="btn-order" id="internal_number_dec">&#9650;</button>
+                </div>
+            </th>
+            <th scope="col">شماره مستقیم
+                <div class="d-flex gap-1">
+                    <button class="btn-order"id="direct_number_asc">&#9660;</button>
+                    <button class="btn-order"id="direct_number_dec">&#9650;</button>
+                </div>
+            </th>
+        </tr>
+    </thead>
+    <tbody id="tableBody">
+    </tbody>
+</table>
+
+<!-- pagination -->
+<div class="d-flex justify-content-center my-3" id="pagination"></div>
+
+{% endblock content %}
